@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulários</title>
+</head>
+
+<body>
+    <header>
+        <h1>Formulários</h1>
+    </header>
+
+    <main>
+        <form>
+            <fieldset>
+                <legend>Informações pessoais</legend>
+
+                <div>
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome" required minlength="18" maxlength="15">
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div>
+                    <label for="cpf">CPF:</label>
+                    <input type="number" id="cpf" placeholder="Digite seu e-mail" required min="10000000000"
+                        max="99999999">
+                </div>
+
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" placeholder="Digite uma senha">
+                </div>
+
+                <div>
+                    <label for="foto">Foto de perfil:</label>
+                    <input type="file" id="foto" accept="jpg,.jpeg,.png,.svg" </div>
+
+                    <div>
+                        <label for="nascimento">Data de nascimento:</label>
+                        <input type="date" id="nascimento" max="2007-10-22">
+                    </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Gostos pessoais / Tamanhos</legend>
+
+                <div>
+                    <label for="cor-preferida">Cor-preferida</label>
+                    <input type="color" id="cor-preferida">
+                </div>
+
+                <div>
+                    <h2>Selecione seu estilo musical favorito:</h2>
+
+                    <div>
+                        <input type="checkbox" id="funk">
+                        <label for="funk">Funk</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="piseiro">
+                        <label for="piseiro">Piseiro</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="rock">
+                        <label for="rock">Rock</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="rock">
+                        <label for="rock">Rock</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="sertanejo">
+                        <label for="sertanejo">Sertanejo</label>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>Selecione sua preferência:</h2>
+
+                    <div>
+                        <input type="radio" id="doce" name="preferencia">
+                        <label for="doce">Doce</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="Salgado" name="preferencia">
+                        <label for="salgado">Salgado</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="ambos" name="preferencia">
+                        <label for="ambos">Ambos</label>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="tamanho">Selecione o tamanho de camiseta:</label>
+                    <select name="tamanho" id="tamanho">
+                        <option disabled selected>Selecione...</option>
+                        <option value="PP">PP</option>
+                        <option value="P">P</option>
+                        <option value="M">M</option>
+                        <option value="G">G</option>
+                        <option value="GG">GG</option>
+                        <option value="XG">XG</option>
+                        <option value="XGG">XGG</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="descricao">Fale mais sobre você</label>
+                    <textarea name="descricao" id="descricao" placeholder="Fale aqui sobre você" cols="30"
+                        rows="10"></textarea>
+                </div>
+            </fieldset>
+
+            <button>Enviar</button>
+        </form>
+    </main>
+</body>
+
+</html>
